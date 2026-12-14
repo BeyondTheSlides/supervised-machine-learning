@@ -1,7 +1,15 @@
 # Lab 2: Reading a Regression — How Strong Will This Concrete Be?
 
-Companion files for the Beyond the Slides video **Lab 2** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 2: How Strong Will This Concrete Be? Reading a Regression in Python**](https://youtu.be/BbCn_LsBFDY),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 2: Reading a Regression](https://youtu.be/LJ5g8npZyyU); test yourself afterwards with
+[Q&A 2](https://youtu.be/1MIx0N6WciA).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab02/lab2_concrete_strength.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab02/lab2_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab02/lab2_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|
@@ -14,7 +22,7 @@ the video, then try the exercises.
 
 ## Run it in Google Colab (nothing to install)
 
-Use the *Open in Colab* buttons in the series README, or go to https://colab.research.google.com, choose
+Use the *Open in Colab* buttons above, or go to https://colab.research.google.com, choose
 **File → Upload notebook** and pick `lab2_concrete_strength.ipynb`. Run each cell with ▶ or **Shift + Enter**, from
 top to bottom. Colab already has every package the notebook needs; the data is downloaded by the notebook itself.
 

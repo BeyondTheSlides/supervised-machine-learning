@@ -15,6 +15,7 @@ Learn supervised machine learning from the ground up. Each lesson comes in three
 - How to recognise underfitting, overfitting and data leakage before they fool you
 - How to read a regression: coefficients, standard errors, intervals, p-values and R²
 - Why models go wrong in two different ways, bias and variance, and how a validation set finds the balance
+- How to predict a yes or no with logistic regression, naive Bayes and k-nearest neighbors, and judge it with a confusion matrix, precision, recall and ROC curves
 - How to do all of it in Python with pandas, scikit-learn and statsmodels
 
 ## What you need first
@@ -39,6 +40,9 @@ Learn supervised machine learning from the ground up. Each lesson comes in three
 | 2 | Lecture | [Lec. 2: Reading a Regression: Uncertainty, Bias and Variance](https://youtu.be/LJ5g8npZyyU) | Coefficients in real units, holding inputs fixed, standard errors and p-values, R², bias and variance, validation | — |
 | 2 | Lab | [Lab 2: How Strong Will This Concrete Be? Reading a Regression in Python](https://youtu.be/BbCn_LsBFDY) | Read a regression on real concrete tests: split by recipe, statsmodels tables, bootstrap SE, log(age), validation | [Notebook](lab02/lab2_concrete_strength.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab02/lab2_concrete_strength.ipynb) |
 | 2 | Q&A | [Q&A 2: Eight Questions About Reading a Regression](https://youtu.be/1MIx0N6WciA) | Eight questions with time to think: units and p-values, R² by hand, effect size, shared credit, more data, best of twenty | — |
+| 3 | Lecture | [Lec. 3: Classification: Logistic Regression, Naive Bayes, k-NN and How to Judge Them](https://youtu.be/GcOPov2UGAQ) | Logistic regression and odds, Bayes and naive Bayes, k-NN, the confusion matrix, accuracy trap, precision/recall, ROC and AUC | — |
+| 3 | Lab | [Lab 3: Will This Visitor Buy? Classifiers in Python](https://youtu.be/i9RRLigONoo) | Classify real online-store sessions: stratified split, baseline, logistic regression and thresholds, k-NN, naive Bayes, ROC | [Notebook](lab03/lab3_shoppers.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab03/lab3_shoppers.ipynb) |
+| 3 | Q&A | [Q&A 3: Eight Questions About Classifiers](https://youtu.be/wyo1xgD2ajQ) | Eight questions with time to think: odds, a confusion matrix by hand, base rates, AUC puzzles, 1-NN, cost thresholds, duplicated clues | — |
 
 ## Practise, then check
 
@@ -48,6 +52,7 @@ Work through the exercises before you look at the solutions: the struggle is whe
 |---|---|---|
 | Lab 1 | [Exercises](lab01/lab1_exercises.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab01/lab1_exercises.ipynb) | [Solutions](lab01/lab1_exercise_solutions.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab01/lab1_exercise_solutions.ipynb) |
 | Lab 2 | [Exercises](lab02/lab2_exercises.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab02/lab2_exercises.ipynb) | [Solutions](lab02/lab2_exercise_solutions.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab02/lab2_exercise_solutions.ipynb) |
+| Lab 3 | [Exercises](lab03/lab3_exercises.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab03/lab3_exercises.ipynb) | [Solutions](lab03/lab3_exercise_solutions.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab03/lab3_exercise_solutions.ipynb) |
 
 ## Run the notebooks on your own computer
 
@@ -70,6 +75,7 @@ The notebooks download their data from its public source. Sources, licenses and 
 
 - **Lab 1:** Seoul Bike Sharing Demand, UCI Machine Learning Repository (CC BY 4.0). Details in [`lab01/DATASET.md`](lab01/DATASET.md).
 - **Lab 2:** Concrete Compressive Strength, UCI Machine Learning Repository (CC BY 4.0). Details in [`lab02/DATASET.md`](lab02/DATASET.md).
+- **Lab 3:** Online Shoppers Purchasing Intention, UCI Machine Learning Repository (CC BY 4.0). Details in [`lab03/DATASET.md`](lab03/DATASET.md).
 
 ---
 

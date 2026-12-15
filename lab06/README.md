@@ -49,6 +49,4 @@ used Python 3.12, scikit-learn 1.10 and pandas 3.1).
 
 - **The data does not download.** Check your connection and run the cell again; the file comes from this
   folder on GitHub.
-- **`cannot import name 'root_mean_squared_error'`.** Your scikit-learn is older than 1.4. Update it with
-  `pip install -U scikit-learn`.
 - **`NameError`.** A cell was skipped. Use *Run all* (Colab: Runtime → Run all) to start again from the top.

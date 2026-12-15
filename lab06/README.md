@@ -40,7 +40,7 @@ jupyter notebook lab6_buildings.ipynb
 | Rule with a rate per use | 0.275, 31% |
 | Ridge pipeline (cross-validated) | 0.264, 32% |
 | Test set | 0.267, 32% (interval 29% to 35%) |
-| 55 buildings new in 2024 | 0.342, 37% |
+| 55 buildings new in 2024 | 0.342, 35% |
 
 Results should match to the decimals shown. Tiny differences are possible with other library versions (the video
 used Python 3.12, scikit-learn 1.10 and pandas 3.1).

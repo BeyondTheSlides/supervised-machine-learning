@@ -26,7 +26,7 @@ the numbers in the video should stay reproducible.
 - `energy_use` is missing for 152 buildings in 2023; a few reported values are clearly wrong (one is more than a
   thousand times what you would expect).
 - `floors` is 0 for nine buildings, which means "not recorded".
-- `neighborhood` comes in two spellings (`Downtown`, `DOWNTOWN`).
+- `neighborhood` comes in two spellings (`Downtown`, `DOWNTOWN`; `Magnolia/Queen Anne`, `MAGNOLIA / QUEEN ANNE`).
 - A missing `second_use` means that there is no second use.
 - The benchmarking rule covers buildings of 20,000 square feet and more. Do not
   apply the model to small houses.

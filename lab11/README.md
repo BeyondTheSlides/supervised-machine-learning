@@ -1,7 +1,15 @@
 # Lab 11: Can a Forest Recognize a Forest? Random Forests and Boosting in Python
 
-Companion files for the Beyond the Slides video **Lab 11** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 11: Can a Forest Recognize a Forest? Random Forests and Boosting in Python**](https://youtu.be/F73ngiQlVn0),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 11: The Wisdom of Shaky Trees: Random Forests and Boosting](https://youtu.be/NgxxuzcjnWk); test yourself afterwards with
+[Q&A 11](https://youtu.be/Jb2boPKoNsI).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab11/lab11_forest_cover.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab11/lab11_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab11/lab11_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|
@@ -14,7 +22,7 @@ the video, then try the exercises.
 
 ## Run it in Google Colab (nothing to install)
 
-Use the *Open in Colab* buttons in the series README, or go to https://colab.research.google.com, choose
+Use the buttons above, or go to https://colab.research.google.com, choose
 **File → Upload notebook** and pick `lab11_forest_cover.ipynb`. Run each cell with ▶ or **Shift + Enter**, from top to
 bottom. The whole notebook takes about five to ten minutes on Colab, because it trains several thousand trees.
 

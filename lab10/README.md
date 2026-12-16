@@ -38,11 +38,12 @@ jupyter notebook lab10_beans.ipynb
 | First question | is the bean at most 280.7 pixels long? |
 | Small tree (8 leaves), test | 81.7% |
 | Pruned tree (28 leaves), cross-validation / test | 90.7% / 91.2% |
-| Full tree (656 leaves), cross-validation / test | 88.9% / 89.7% |
+| Full tree (656 leaves), cross-validation / test | about 89% / about 90% |
 
 With scikit-learn 1.8 or newer, results should match to the decimals shown (the video used Python 3.12, scikit-learn 1.10
-and pandas 3.1). Older versions break ties differently: the full tree then scores 89.5% on the test beans, and some rows of
-the pruning and seed tables change slightly.
+and pandas 3.1). Older versions, such as the one in Google Colab when we tested it, break ties differently: the small tree then
+asks about `width` to separate Bombay from Cali, the full tree scores 89.5% on the test beans, and some rows of the pruning and seed
+tables change slightly. The pruned tree is the same: 28 leaves, 90.7% and 91.2%.
 
 ## If something goes wrong
 

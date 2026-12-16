@@ -1,9 +1,9 @@
 # Lab 6: From Messy Table to Working Model, End to End in Python
 
-Code along with the video [**Lab 6: From Messy Table to Working Model, End to End in Python**](https://youtu.be/AeMvitzWefQ),
+Code along with the video [**Lab 6: From Messy Table to Working Model, End to End in Python**](https://youtu.be/3pNMLwYTimk),
 then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
 behind it are in [Lec. 6: From Messy Data to a Working Model: Pipelines and Leakage](https://youtu.be/lwER95wOiUs); test yourself afterwards with
-[Q&A 6](https://youtu.be/uxkns4_rzCo).
+[Q&A 6](https://youtu.be/YhEKQq1WAhY).
 
 | Open in Colab | |
 |---|---|

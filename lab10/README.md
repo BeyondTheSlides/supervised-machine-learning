@@ -1,7 +1,15 @@
 # Lab 10: Which Bean Is It? Decision Trees in Python
 
-Companion files for the Beyond the Slides video **Lab 10** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 10: Which Bean Is It? Decision Trees in Python**](https://youtu.be/aISjjkjwKXs),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 10: A Few Good Questions: Decision Trees](https://youtu.be/9oRTAzlhIIY); test yourself afterwards with
+[Q&A 10](https://youtu.be/7lviii18bXA).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab10/lab10_beans.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab10/lab10_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab10/lab10_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|

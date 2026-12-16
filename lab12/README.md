@@ -1,7 +1,15 @@
-# Lab 12: Find the Sick Trees from Space. Rare Cases in Python
+# Lab 12: Find the Sick Trees from Space: Imbalanced Data in Python
 
-Companion files for the Beyond the Slides video **Lab 12** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 12: Find the Sick Trees from Space: Imbalanced Data in Python**](https://youtu.be/9S7erx7U16w),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 12: Two Pearls in a Hundred: Learning from Rare Cases](https://youtu.be/pXrjPiHbY8Q); test yourself afterwards with
+[Q&A 12](https://youtu.be/N44eW3Mtga8).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab12/lab12_sick_trees.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab12/lab12_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab12/lab12_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|
@@ -14,7 +22,7 @@ the video, then try the exercises.
 
 ## Run it in Google Colab (nothing to install)
 
-Use the *Open in Colab* buttons in the series README, or go to https://colab.research.google.com, choose
+Use the buttons above, or go to https://colab.research.google.com, choose
 **File → Upload notebook** and pick `lab12_sick_trees.ipynb`. Run each cell with ▶ or **Shift + Enter**, from top to
 bottom. The whole notebook takes about a minute.
 

@@ -1,7 +1,15 @@
 # Lab 7: Build a Search That Learns. Bayesian Optimization in Python
 
-Companion files for the Beyond the Slides video **Lab 7** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 7: Build a Search That Learns: Bayesian Optimization in Python**](https://youtu.be/1wI1xzoeDYk),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 7: A Search That Learns: Bayesian Optimization](https://youtu.be/ol-MzneErqk); test yourself afterwards with
+[Q&A 7](https://youtu.be/bqn_Q8Um04Q).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab07/lab7_wing_noise.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab07/lab7_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab07/lab7_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|

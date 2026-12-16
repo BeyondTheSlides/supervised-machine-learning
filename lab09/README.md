@@ -1,7 +1,15 @@
 # Lab 9: Finding Gamma Rays in the Night Sky: Support Vector Machines in Python
 
-Companion files for the Beyond the Slides video **Lab 9** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 9: Finding Gamma Rays in the Night Sky: Support Vector Machines in Python**](https://youtu.be/YW6O_Z7EroU),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 9: The Widest Path: Support Vector Machines and Kernels](https://youtu.be/14QExMdC58Q); test yourself afterwards with
+[Q&A 9](https://youtu.be/bM9IlRbrvEY).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab09/lab9_gamma_telescope.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab09/lab9_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab09/lab9_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|

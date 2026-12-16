@@ -1,7 +1,15 @@
 # Lab 4: Which Companies Will Fail? Costs, Cross-Validation and the Lasso in Python
 
-Companion files for the Beyond the Slides video **Lab 4** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 4: Which Companies Will Fail? Costs, Cross-Validation and Lasso in Python**](https://youtu.be/Pc4eBi6DJac),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 4: Costly Mistakes, Cross-Validation, Ridge and Lasso](https://youtu.be/IpkT_bSrmgU); test yourself afterwards with
+[Q&A 4](https://youtu.be/jn7EEFDuLuA).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab04/lab4_bankruptcy.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab04/lab4_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab04/lab4_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|

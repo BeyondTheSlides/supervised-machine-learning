@@ -1,7 +1,15 @@
 # Lab 5: Is It Really Better? The Bootstrap and Hyperparameter Search in Python
 
-Companion files for the Beyond the Slides video **Lab 5** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 5: Is It Really Better? Bootstrap and Hyperparameter Search in Python**](https://youtu.be/DnXcZsmVZHw),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 5: How Sure Are You? The Bootstrap and Hyperparameter Search](https://youtu.be/6WQbU7MIq0I); test yourself afterwards with
+[Q&A 5](https://youtu.be/rRepi6H62cU).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab05/lab5_power_plant.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab05/lab5_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab05/lab5_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|

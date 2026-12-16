@@ -1,7 +1,15 @@
 # Lab 8: Which Sensors Can Come Off the Wall? Feature Selection in Python
 
-Companion files for the Beyond the Slides video **Lab 8** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 8: Which Sensors Can Come Off the Wall? Feature Selection in Python**](https://youtu.be/xHOIJbdZ-PM),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 8: Useless Alone, Brilliant Together: Feature Selection](https://youtu.be/MRAeMcRHaHU); test yourself afterwards with
+[Q&A 8](https://youtu.be/EF3s97AZB6I).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab08/lab8_house_sensors.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab08/lab8_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab08/lab8_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|

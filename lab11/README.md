@@ -39,7 +39,8 @@ jupyter notebook lab11_forest_cover.ipynb
 | Bagging by hand, 99 trees, on held-back training patches | 85.6% |
 | Random forest, out of bag / cross-validation | 83.9% / 83.5% |
 | Forest with all 54 columns, out of bag | 84.9% |
-| Boosting, learning rate 0.3 / 1.0 | 83.8% / 75.1% |
+| Boosting with 200 trees, learning rate 0.03 / 0.3 | 81.3% / 83.8% |
+| Boosting with 1,000 trees, learning rate 0.03 | 83.6% |
 | Vote / stacking, cross-validation | 84.8% / 85.3% |
 | Test: one tree / forest / stacking | 79.1% / 84.8% / 86.0% |
 

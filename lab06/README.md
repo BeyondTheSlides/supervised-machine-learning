@@ -1,7 +1,15 @@
 # Lab 6: From Messy Table to Working Model, End to End in Python
 
-Companion files for the Beyond the Slides video **Lab 6** (Supervised Machine Learning series). Code along with
-the video, then try the exercises.
+Code along with the video [**Lab 6: From Messy Table to Working Model, End to End in Python**](https://youtu.be/AeMvitzWefQ),
+then try the exercises. Part of the [Supervised Machine Learning](../README.md) series by Beyond the Slides. The ideas
+behind it are in [Lec. 6: From Messy Data to a Working Model: Pipelines and Leakage](https://youtu.be/lwER95wOiUs); test yourself afterwards with
+[Q&A 6](https://youtu.be/uxkns4_rzCo).
+
+| Open in Colab | |
+|---|---|
+| Lab notebook (start here) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab06/lab6_buildings.ipynb) |
+| Exercises | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab06/lab6_exercises.ipynb) |
+| Solutions (after you have tried) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab06/lab6_exercise_solutions.ipynb) |
 
 | File | What it is |
 |---|---|

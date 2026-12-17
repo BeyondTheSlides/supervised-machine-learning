@@ -77,6 +77,8 @@ Learn supervised machine learning from the ground up. Each lesson comes in three
 | 12 | Lecture | [Lec. 12: Two Pearls in a Hundred: Learning from Rare Cases](https://youtu.be/pXrjPiHbY8Q) | Why accuracy hides rare cases, balanced accuracy, weights, copies, SMOTE and undersampling as one dial, and costs that set the cutoff | — |
 | 12 | Lab | [Lab 12: Find the Sick Trees from Space: Imbalanced Data in Python](https://youtu.be/9S7erx7U16w) | A 98.3% accurate model that finds one of 74 sick trees: weights, hand-written copies and SMOTE, the leak, costs, and another place | [Notebook](lab12/lab12_sick_trees.ipynb) · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/BeyondTheSlides/supervised-machine-learning/blob/main/lab12/lab12_sick_trees.ipynb) |
 | 12 | Q&A | [Q&A 12: Eight Questions About Rare Cases and Imbalanced Data](https://youtu.be/N44eW3Mtga8) | Eight questions with time to think: an airport bell, a rare forgery, undoing a weight, SMOTE by hand, two errors in four lines | — |
+| 1 | Practice exam | [Practice Exam 1: 25 Machine Learning Questions with Full Solutions](https://youtu.be/fJ4orvbNUpQ) | Twenty-five questions from all twelve lessons, topic by topic, each with a worked solution and the lecture to review | — |
+| 2 | Practice exam | [Practice Exam 2: 25 Harder Machine Learning Questions, Fully Solved](https://youtu.be/Jh8Dg7Mo4Dk) | Twenty-five mixed and harder questions: decision maps, hand calculations, code that crashes, and a whole project in order | — |
 
 ## Practise, then check
 
